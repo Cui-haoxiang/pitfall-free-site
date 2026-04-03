@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 
-const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || 'http://localhost:3001';
+const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || '';
 
 const RESULT_TEXT = {
   0: '进行中',
@@ -218,7 +218,7 @@ export default function App() {
               />
             </label>
             <button className="btn btn-primary" type="submit" disabled={submitting}>
-              {submitting ? '提交中...' : '发布并上链'}
+              {submitting ? '提交中...' : '发布并创建投票'}
             </button>
           </form>
         </section>
