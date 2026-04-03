@@ -1,0 +1,63 @@
+[
+  {
+    "inputs": [],
+    "name": "getTopicCount",
+    "outputs": [{ "internalType": "uint256", "name": "", "type": "uint256" }],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [{ "internalType": "uint256", "name": "topicId", "type": "uint256" }],
+    "name": "getTopic",
+    "outputs": [
+      {
+        "components": [
+          { "internalType": "uint256", "name": "id", "type": "uint256" },
+          { "internalType": "address", "name": "creator", "type": "address" },
+          { "internalType": "string", "name": "title", "type": "string" },
+          { "internalType": "string", "name": "company", "type": "string" },
+          { "internalType": "bytes32", "name": "reportHash", "type": "bytes32" },
+          { "internalType": "uint256", "name": "deadline", "type": "uint256" },
+          { "internalType": "uint256", "name": "supportVotes", "type": "uint256" },
+          { "internalType": "uint256", "name": "opposeVotes", "type": "uint256" },
+          { "internalType": "bool", "name": "finalized", "type": "bool" },
+          { "internalType": "uint8", "name": "result", "type": "uint8" }
+        ],
+        "internalType": "struct AvoidPitfallVote.Topic",
+        "name": "",
+        "type": "tuple"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      { "internalType": "string", "name": "title", "type": "string" },
+      { "internalType": "string", "name": "company", "type": "string" },
+      { "internalType": "bytes32", "name": "reportHash", "type": "bytes32" },
+      { "internalType": "uint256", "name": "deadline", "type": "uint256" }
+    ],
+    "name": "createTopic",
+    "outputs": [{ "internalType": "uint256", "name": "topicId", "type": "uint256" }],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      { "internalType": "uint256", "name": "topicId", "type": "uint256" },
+      { "internalType": "bool", "name": "support", "type": "bool" }
+    ],
+    "name": "vote",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [{ "internalType": "uint256", "name": "topicId", "type": "uint256" }],
+    "name": "finalizeTopic",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+]

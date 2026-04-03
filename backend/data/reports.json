@@ -1,0 +1,45 @@
+{
+  "reports": [
+    {
+      "id": "7e461668-c45c-43b6-977e-4a112c30ddbc",
+      "title": "测试报告",
+      "company": "测试公司",
+      "summary": "这是一条联调测试记录",
+      "evidenceUrl": "https://example.com",
+      "riskTags": [
+        "虚假承诺"
+      ],
+      "authorName": "匿名用户",
+      "authorWallet": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+      "createdAt": "2026-04-03T02:02:47.987Z",
+      "reportHash": "0x9cdf5944cc31ffd75b0415165168220933d89373a65aa957f143a654e2a6d953",
+      "topicId": 0,
+      "anchorTxHash": "0xf448fe107e4bbcee3725ca75a97601631fb0f71bbf03de6d69c5d2923ba66b91",
+      "deadlineAt": "2026-04-05T02:02:47.987Z",
+      "supportVotes": 0,
+      "opposeVotes": 0,
+      "finalized": false,
+      "result": 0,
+      "voters": []
+    },
+    {
+      "id": "a367bbb3-1052-4466-a0d5-916cbfd4c947",
+      "title": "免费模式测试",
+      "company": "朋友公司",
+      "summary": "测试不用钱包也可投票",
+      "evidenceUrl": "",
+      "riskTags": [],
+      "authorName": "匿名用户",
+      "createdAt": "2026-04-03T02:12:54.464Z",
+      "deadlineAt": "2026-04-03T03:12:54.464Z",
+      "reportHash": "0xcd870a287f3dce8d064ecae674c3a9626da4d4e1601ea65d3ed5674891a63a1b",
+      "topicId": 1,
+      "anchorTxHash": "offchain",
+      "supportVotes": 0,
+      "opposeVotes": 0,
+      "finalized": false,
+      "result": 0,
+      "voters": []
+    }
+  ]
+}
